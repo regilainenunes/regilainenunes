@@ -10,14 +10,18 @@
   <a href="https://github.com/regilainenunes"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
+<p align="center">
+  <img src="./assets/apresentacao.svg" width="720" alt="Mini-chat: Oi! O que você está construindo? O PegadaZero, cálculo de pegada de carbono. Com qual stack? React, FastAPI e Supabase. E C nos estudos." />
+</p>
+
 ## Sobre
 
 Desenvolvendo o PegadaZero, uma plataforma de cálculo de pegada de carbono. Em paralelo, praticando lógica em C com desafios de jogos.
 
-## Stack
+## Stack em destaque
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,python,fastapi,supabase,postgres,docker,vercel,c&theme=dark" alt="Ícones da stack: TypeScript, React, Python, FastAPI, Supabase, PostgreSQL, Docker, Vercel, C" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,python,fastapi,supabase,postgres,docker,vercel,c&theme=dark&perline=9" alt="Ícones da stack: TypeScript, React, Python, FastAPI, Supabase, PostgreSQL, Docker, Vercel, C" />
 </p>
 
 ## Destaques
@@ -51,7 +55,27 @@ Desenvolvendo o PegadaZero, uma plataforma de cálculo de pegada de carbono. Em 
   </tr>
 </table>
 
+## Números
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=regilainenunes&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://streak-stats.demolab.com?user=regilainenunes&hide_border=true&theme=tokyonight&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=regilainenunes&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas" />
+</p>
+
+## Troféus
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=regilainenunes&theme=tokyonight&no-frame=true&row=1&column=6" alt="Troféus do perfil" />
+</p>
+
 ## Atividade
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Gráfico 3D isométrico de contribuições" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/regilainenunes/regilainenunes/output/github-snake-dark.svg" />

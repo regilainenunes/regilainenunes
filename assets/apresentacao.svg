@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img" aria-label="Mini-chat de apresentação">
+  <style>
+    .b{font:500 15px system-ui,-apple-system,Segoe UI,sans-serif}
+    .m{opacity:0;animation:in .5s ease forwards}
+    .m1{animation-delay:.3s}.m2{animation-delay:1.6s}.m3{animation-delay:2.9s}.m4{animation-delay:4.2s}
+    @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){.m{animation:none;opacity:1}}
+  </style>
+  <rect width="720" height="250" rx="18" fill="#0F172A"/>
+  <g class="m m1"><rect x="24" y="22" width="300" height="40" rx="14" fill="#1E293B"/><text x="42" y="47" class="b" fill="#E2E8F0">Oi! O que você está construindo?</text></g>
+  <g class="m m2"><rect x="300" y="74" width="396" height="40" rx="14" fill="#2563EB"/><text x="318" y="99" class="b" fill="#FFFFFF">O PegadaZero: cálculo de pegada de carbono.</text></g>
+  <g class="m m3"><rect x="24" y="126" width="230" height="40" rx="14" fill="#1E293B"/><text x="42" y="151" class="b" fill="#E2E8F0">Com qual stack?</text></g>
+  <g class="m m4"><rect x="330" y="178" width="366" height="40" rx="14" fill="#2563EB"/><text x="348" y="203" class="b" fill="#FFFFFF">React, FastAPI e Supabase. E C nos estudos.</text></g>
+</svg>
